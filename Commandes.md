@@ -19,7 +19,7 @@ Commande | Action | Grade
 /land home | Permet de retourner à son home de claim. | Tous
 /land manage | Voir les paramètres modifiables du claim où vous êtes présent. | Tous
 /land manageall | Modifier les paramètres de tous vos claims actuels. | Tous
-/rang | Voir votre avancée dans les rangs | Tous
+/rang | Voir votre avancée dans votre classe | Tous
 /wiki | Avoir le lien pour ce site | Tous
 /monping | Actualiser votre PING | Tous
 /suggestion | Les liens pour donner vos suggestions | Tous
