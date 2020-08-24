@@ -1,6 +1,6 @@
 # Index
 
-* Vanilla
+* [Vanilla](https://github.com/Gayytis/NorthCraft/wiki/Commandes#commandes-vanilla)
 
 ---
 
