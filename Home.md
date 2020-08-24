@@ -6,4 +6,4 @@ Il existe plusieurs catégories, référez-vous-y afin de trouver ce que vous ch
 # Index
 
 * [I- Vanilla](https://github.com/Gayytis/NorthCraft/wiki/Vanilla)
-* [II- Commandes]([I- Vanilla](https://github.com/Gayytis/NorthCraft/wiki/Commandes)
+* [II- Commandes](https://github.com/Gayytis/NorthCraft/wiki/Commandes)
