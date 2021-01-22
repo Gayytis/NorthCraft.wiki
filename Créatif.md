@@ -22,11 +22,11 @@ Les avantages de ces grades vous sont dits en jeu et ces derniers sont exhaustif
 # Comment obtenir des points ?
 Il existe quatre moyens d'avoir des points à l'heure actuelle.
 * I- Voter
-En effet, voter vous rapporte 1 point par vote.
-De plus, à certains paliers de vote vous donneront des points un peu plus conséquents.
+-> En effet, voter vous rapporte 1 point par vote.
+-> De plus, à certains paliers de vote vous donneront des points un peu plus conséquents.
 
 * II- Le /quotidien
-Tous les joueurs vous pouvez faire un petit /quotidien et obtenir un peu de moula comme ça, gratuitement.
+-> Tous les joueurs vous pouvez faire un petit /quotidien et obtenir un peu de moula comme ça, gratuitement.
 
 * III- Jouer
-A chaque heure de jeu vous obtiendrez un demi-point. 
+-> A chaque heure de jeu vous obtiendrez un demi-point. 
