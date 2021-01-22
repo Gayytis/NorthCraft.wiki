@@ -1,6 +1,8 @@
 Index :
 * [I- Liste des grades](https://github.com/Gayytis/NorthCraft/wiki/Créatif/#liste-des-grades)
 * [II- Avantages des grades](https://github.com/Gayytis/NorthCraft/wiki/Créatif/#avantages-des-grades)
+* [III- Obtenir des points](https://github.com/Gayytis/NorthCraft/wiki/Créatif/#comment-obtenir-des-points)
+
 
 # Liste des grades
 Grade | Obtention | Par qui
@@ -15,3 +17,16 @@ Professionnel | Boutique : 5€ | Tout le monde
 Artiste | Boutique : 15€ | Tout le monde
 
 # Avantages des grades
+Les avantages de ces grades vous sont dits en jeu et ces derniers sont exhaustifs.
+
+# Comment obtenir des points ?
+Il existe quatre moyens d'avoir des points à l'heure actuelle.
+* I- Voter
+En effet, voter vous rapporte 1 point par vote.
+De plus, à certains paliers de vote vous donneront des points un peu plus conséquents.
+
+* II- Le /quotidien
+Tous les joueurs vous pouvez faire un petit /quotidien et obtenir un peu de moula comme ça, gratuitement.
+
+* III- Jouer
+A chaque heure de jeu vous obtiendrez un demi-point. 
