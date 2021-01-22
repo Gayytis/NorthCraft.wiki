@@ -20,7 +20,7 @@ Artiste | Boutique : 15€ | Tout le monde
 Les avantages de ces grades vous sont dits en jeu et ces derniers sont exhaustifs.
 
 # Comment obtenir des points ?
-Il existe trois moyens d'avoir des points à l'heure actuelle.
+Il existe cinq moyens d'avoir des points à l'heure actuelle.
 * I- Voter
 
 En effet, voter vous rapporte 1 point par vote.
@@ -29,8 +29,18 @@ De plus, à certains paliers de vote vous donneront des points un peu plus cons�
 
 * II- Le /quotidien
 
- Tous les joueurs vous pouvez faire un petit /quotidien et obtenir un peu de moula comme ça, gratuitement.
+Tous les joueurs vous pouvez faire un petit /quotidien et obtenir un peu de moula comme ça, gratuitement.
 
 * III- Jouer
 
- A chaque heure de jeu vous obtiendrez un demi-point. 
+A chaque heure de jeu vous obtiendrez un demi-point. 
+
+* IV- GiveAll
+
+Tous les jours à 20h30 un GiveAll sera effectuer.
+
+Petite exception le dimanche, les giveall se feront à 10h30, 15h30 et 19h30
+
+* V- Investissement
+
+A partir du grade Jardinier vous pouvez utiliser la commande /invest.
