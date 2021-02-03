@@ -63,7 +63,9 @@ Commande | Action | Grade
 /vp claim | Récupérer vos récompenses de vote en attente | Tous
 /rt | Se téléporter aléatoirement sur la map | Tous
 /spawn | Retourner au point de départ | Tous
-/exp withdraw <montant> | Retirer vos niveaux d'XP pour les transformer en bouteille | Tous
+/lock | Verrouiller une porte, coffre, etc. rien que pour vous. | Tous
+/cpassword | Verrouiller une porte, coffre, etc. avec un mot de passe. Quiconque possède le mot de passe peut utiliser ce que vous avez verrouillé alors utilisez un mot de passe un peu complexe et pas "1234" ;) | Tous
+/unlock | Déverrouiller quelque chose que vous avez verrouillé. | Tous
 /sc | Copier un panneau visé pour le coller ailleurs | Aventurier
 /ec ou /enderchest | Ouvrir votre EnderChest sans avoir à en poser un | Aventurier
 /near | Voir les joueurs près de vous | Aventurier
