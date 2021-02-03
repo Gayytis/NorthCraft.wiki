@@ -32,9 +32,9 @@ Tout d'abord : Oui, c'est payant.
 
 Il ne faut pas payer avec de l'argent réel. Nous avons une monnaie virtuelle appelée "Or", qui, accrochez-vous bien, est composée de lingots d'or.
 
-Un lingot d'or vaut 5 "Or", un bloc d'or en vaut 45.
+Un lingot d'or vaut 9 "Or", un bloc d'or en vaut 81 tandis qu'une pépite d'or en vaut 1.
 
-De plus, votre premier claim est **gratuit**. A chaque autre claim s'ajouteront une valeur de 15 Ors. Cela signifie que votre deuxième claim coûtera 15, votre troisième 30, etc.
+De plus, vos deux premiers claims sont **gratuits**. A chaque autre claim s'ajouteront une valeur de 5 Ors. Cela signifie que votre troisième claim coûtera 5, votre quatrième 10, etc.
 
 Maintenant que cela est expliqué, comment pouvez-vous créer un claim ?
 
@@ -61,16 +61,9 @@ Vous avez deux manières de protéger votre équipement :
 1. Mettez-le dans votre EnderChest. C'est la manière la plus simple et la plus effective de le faire.
 2. Utilisez notre plugin de protection de contenant !
 
-Pour faire fonctionner notre plugin, vous devez être muni d'un panneau.
-Il suffit juste de mettre ceci sur votre panneau :
-
-![](https://mc-northcraft.fr/img/lock1.png)
-
-Vous pouvez rajouter des personnes sur votre panneau en cliquant sur ce dernier et en effectuant la commande ``/lock <numéro de ligne (1 à 4)> <pseudonyme>``
-
-Par exemple :
-
-![](https://mc-northcraft.fr/img/lock2.png)
+* /lock : Verrouiller une porte, coffre, etc. rien que pour vous.
+* /cpassword <MDP> : Verrouiller une porte, coffre, etc. avec un mot de passe. Quiconque possède le mot de passe peut utiliser ce que vous avez verrouillé alors utilisez un mot de passe un peu complexe et pas "1234" ;)
+* /unlock : Déverrouiller quelque chose que vous avez verrouillé.
 
 # Vote
 Ici, vous aurez toutes les informations à savoir à propos des votes.
